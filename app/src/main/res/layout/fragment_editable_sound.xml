@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/editable_sound_fragment_main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="5dp"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_red_frame_thick_transparent"
+        android:minHeight="50dp">
+
+        <ImageButton
+            android:id="@+id/pause_or_continue_button_in_editable_sound_fragment"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="5dp"
+            android:layout_marginTop="5dp"
+            android:src="@drawable/ic_action_continue" />
+
+        <SeekBar
+            android:id="@+id/seek_bar_in_editable_sound_fragment"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_alignTop="@id/pause_or_continue_button_in_editable_sound_fragment"
+            android:layout_alignBottom="@id/pause_or_continue_button_in_editable_sound_fragment"
+            android:layout_marginStart="50dp"
+            android:layout_marginEnd="50dp" />
+
+        <ImageButton
+            android:id="@+id/delete_button_in_editable_sound_fragment"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/seek_bar_in_editable_sound_fragment"
+            android:layout_alignBottom="@id/seek_bar_in_editable_sound_fragment"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="5dp"
+            android:src="@drawable/ic_action_undone"
+            android:background="?android:selectableItemBackgroundBorderless"
+            tools:targetApi="lollipop"/>
+
+        <EditText
+            android:id="@+id/description_edit_text_in_editable_sound_fragment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/seek_bar_in_editable_sound_fragment"
+            android:layout_marginStart="19dp"
+            android:layout_marginBottom="10dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:hint="@string/DESCRIPTIONstring"
+            android:maxWidth="180dp"
+            android:textSize="21dp" />
+
+        <TextView
+            android:id="@+id/timer_in_editable_sound_fragment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/seek_bar_in_editable_sound_fragment"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="30dp"
+            android:text="@string/ExtendedNumericCountingBeginning"
+            android:textSize="16dp" />
+    </RelativeLayout>
+</FrameLayout>

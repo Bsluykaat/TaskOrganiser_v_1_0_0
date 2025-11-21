@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="360dp"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="5dp"
+    tools:context=".pickers.QuickSoundPickerActivity">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="210dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/recording_layout_in_sound_picker"
+            android:layout_width="match_parent"
+            android:layout_height="210dp">
+
+            <View
+                android:id="@+id/DividerInQuickSoundPicker"
+                android:layout_width="1dp"
+                android:layout_height="50dp"
+                android:background="?colorSecondary"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/timer_of_recording_in_sound_picker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="10dp"
+                android:text="@string/ExtendedNumericCountingBeginning"
+                android:textSize="25dp"
+                app:layout_constraintEnd_toStartOf="@id/DividerInQuickSoundPicker"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/counter_of_recording_size_in_sound_picker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/NumericSizeCountingBeginning"
+                android:textSize="25dp"
+                app:layout_constraintEnd_toStartOf="@id/KiloBytesTextView"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/KiloBytesTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="110dp"
+                android:layout_marginTop="10dp"
+                android:text="@string/KiloBytes"
+                android:textSize="25dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/DividerInQuickSoundPicker"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/speak_text_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/SPEAKstring"
+                android:textSize="25dp"
+                app:drawableStartCompat="@drawable/ic_action_start_recording_small"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/pause_or_continue_recording_button_in_sound_picker" />
+
+            <ImageButton
+                android:id="@+id/pause_or_continue_recording_button_in_sound_picker"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginEnd="23dp"
+                android:background="?android:selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_action_pause_for_recorder"
+                android:visibility="invisible"
+
+                app:layout_constraintEnd_toStartOf="@id/complete_recording_button_in_sound_picker"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/timer_of_recording_in_sound_picker"
+                tools:targetApi="lollipop" />
+
+            <ImageButton
+                android:id="@+id/complete_recording_button_in_sound_picker"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginStart="23dp"
+                android:layout_marginTop="30dp"
+                android:background="?android:selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_action_done_dark"
+                android:visibility="invisible"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/pause_or_continue_recording_button_in_sound_picker"
+                app:layout_constraintTop_toBottomOf="@id/timer_of_recording_in_sound_picker"
+                tools:targetApi="lollipop" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </RelativeLayout>
+</LinearLayout>

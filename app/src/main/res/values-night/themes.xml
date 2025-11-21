@@ -1,0 +1,76 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.TaskOrganiser" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/mostLightBlack</item>
+        <item name="colorPrimaryVariant">@color/lightBlack</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/tomatoRed</item>
+        <item name="colorSecondaryVariant">@color/purple_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Theme.TaskOrganiser.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="TextViewStyle">
+        <item name="android:textColor">?attr/colorSecondary</item>
+    </style>
+
+    <style name="AddNewButtonStyle">
+        <item name="android:textColor">@color/addNewButtonShapeColor</item>
+        <item name="drawableStartCompat">@drawable/ic_action_add</item>
+        <item name="drawableTint">@color/addNewButtonShapeColor</item>
+        <item name="android:alpha">0.7</item>
+    </style>
+
+    <style name="ButtonStyleBorderless" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:textColor">?attr/colorSecondary</item>
+    </style>
+
+    <style name="ButtonStyle">
+        <item name="backgroundTint">?attr/colorSecondary</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Theme.TaskOrganiser.Dialog" parent="Theme.AppCompat.DayNight.Dialog.Alert">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/mostLightBlack</item>
+        <item name="colorPrimaryVariant">@color/lightBlack</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/tomatoRed</item>
+        <item name="colorSecondaryVariant">@color/purple_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Theme.TaskOrganiser.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.TaskOrganiser.PopupOverlay" parent="ThemeOverlay.AppCompat.Dark" />
+
+    <style name="SplashTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_picture</item>
+    </style>
+
+    <style name="Transparent" parent="Theme.TaskOrganiser">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.9</item>
+    </style>
+</resources>

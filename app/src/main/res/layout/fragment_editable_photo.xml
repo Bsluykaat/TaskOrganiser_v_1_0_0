@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/editable_photo_fragment_main_layout"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="5dp"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/exception_text_view_in_editable_photo_fragment"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:text="@string/YouHaveChoseVideo"
+            android:textSize="30dp" />
+
+        <RelativeLayout
+            android:id="@+id/editable_photo_fragment_button_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:clickable="true">
+
+            <ImageView
+                android:id="@+id/image_view_in_editable_photo_fragment"
+                android:layout_width="380dp"
+                android:layout_height="460dp"
+                android:layout_centerInParent="true"
+                android:scaleType="centerInside" />
+        </RelativeLayout>
+
+        <ImageButton
+            android:id="@+id/delete_button_in_editable_photo_fragment"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="19dp"
+            android:src="@drawable/ic_action_undone"
+            android:background="?android:selectableItemBackgroundBorderless"
+            tools:targetApi="lollipop"/>
+
+        <ImageButton
+            android:id="@+id/rotate_button_in_editable_photo_fragment"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="19dp"
+            android:layout_marginEnd="10dp"
+            android:layout_toStartOf="@id/delete_button_in_editable_photo_fragment"
+            android:src="@drawable/ic_action_rotate_by_ninety_degrees"
+            android:background="?android:selectableItemBackgroundBorderless"
+            tools:targetApi="lollipop"/>
+    </RelativeLayout>
+</FrameLayout>

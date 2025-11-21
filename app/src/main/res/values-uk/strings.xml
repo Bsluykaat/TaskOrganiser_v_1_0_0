@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Органайзер задач</string>
+    <string name="requestApplicationSettings">На жаль, у зв’язку з нововведенням, які з’явилися у нових версіях Android,
+        робота додатків у фоновому режимі з часом припиняється. Оскільки коректна робота цього додатка залежить
+        безпосередньо від цього, рекомендується увімкнути автозапуск і змінити
+        налаштування Економії енергії на \"Жодних обмежень\". Не хвилюйтеся, це збільшить споживання енергії настільки несуттєво,
+        що це жодним чином не вплине на час роботи вашого пристрою. Також рекомендується змінити \"Інші дозволи\"
+        і дозволити показувати цю програму на екрані блокування, показувати тимчасові сповіщення та показувати спливаючі вікна
+        під час роботи у фоновому режимі, але це вже на ваш розсуд</string>
+    <string name="YouHaveChoseVideo">Розмір фото занадто \n великий, або, можливо, \n ви вибрали відео \n замість зображення. \n На жаль, додавання відео \n поки що неможливе</string>
+    <string name="main_activity_title">Ваші плани, справи та завдання</string>
+    <string name="title_activity_simple_task_creating">Нове завдання</string>
+    <string name="title_activity_repeatable_task_creating">Нове повторюване завдання</string>
+    <string name="ADDstring">ДОДАТИ</string>
+    <string name="WHENstring">Коли:</string>
+    <string name="DESCRIPTIONstring">Опис</string>
+    <string name="PRESSTOCHANGEstring">Натисніть щоб змінити</string>
+    <string name="NAMEstring">Назва</string>
+    <string name="SUBTASKSstring">Підзадачі:</string>
+    <string name="ADDPHOTOstring">Додати фото:</string>
+    <string name="ADDSOUNDTRACKstring">Додати звукозапис:</string>
+    <string name="CREATEstring">Створити</string>
+    <string name="title_activity_statistics">Історія/статистика</string>
+    <string name="CANCELstring">Скасувати</string>
+    <string name="DELETEDstring">Видалено!</string>
+    <string name="DELETEDCOMPLETELYstring">Видалено повністю!</string>
+    <string name="CANCELEDstring">Скасовано!</string>
+    <string name="APPLYstring">застосувати</string>
+    <string name="TASKDELETEDstring">Завдання видалено</string>
+    <string name="TASKDONEDstring">Завдання виконано</string>
+    <string name="TASKUNDONEDstring">Завдання не виконано</string>
+    <string name="IMPLEMENTATIONTIMEDELETEDstring">Час виконання видалено</string>
+    <string name="SUBTASKDELETEDstring">Підзадача видалена</string>
+    <string name="PHOTODELETEDstring">Зображення видалено</string>
+    <string name="SOUNDDELETEDstring">Звукозапис видалено</string>
+    <string name="FROMstring">із</string>
+    <string name="CHANGESAPPLIEDstring">Зміни застосовано</string>
+    <string name="HINTSRESTORED">Підказки відновлені!</string>
+    <string name="APPROVEstring">підтвердити</string>
+    <string name="AREYOUSURETODELETEstring">Ви впевнені що хочете видалити це повністю?</string>
+    <string name="DATEstring">Дата:</string>
+    <string name="TIMEstring">Час:</string>
+    <string name="REMAINSstring">Залишається:</string>
+    <string name="YEARSstring">років</string>
+    <string name="MONTHSstring">місяців</string>
+    <string name="DAYSstring">днів</string>
+    <string name="IfDateIsInvalidString">Будь ласка, введіть коректну дату</string>
+    <string name="IfTimeIsInvalidString">Будь ласка, введіть коректний час</string>
+    <string name="PRIMALVALUEstring">Початкове значення:</string>
+    <string name="NEWVALUEstring">Нове значення:</string>
+    <string name="OKstring" translatable="false">OK</string>
+    <string name="NEWNAMEstring">Нова назва:</string>
+    <string name="days" translatable="false">DD</string>
+    <string name="colon" translatable="false">:</string>
+    <string name="hours" translatable="false">HH</string>
+    <string name="minutes" translatable="false">MM</string>
+    <string name="seconds" translatable="false">SS</string>
+    <string name="MAKEPHOTOstring">зробити фото</string>
+    <string name="CHOOSEFROMGALLERYstring">вибрати з галереї</string>
+    <string name="CameraIsAbsent">На вашому пристрої немає камери :(</string>
+    <string name="NumericCountingBeginning" translatable="false">00 : 00</string>
+    <string name="ExtendedNumericCountingBeginning" translatable="false">00 : 00 : 00</string>
+    <string name="RecordingButtonInstructions">Натисніть і утримуйте кнопку, для того щоб розпочати запис, і відпустіть, коли закінчите</string>
+    <string name="SOUNDISABSENTstring">Звукозапис не було додано!</string>
+    <string name="PHOTOISABSENTstring">Фотографію було \n видалено \n або переміщено!</string>
+    <string name="CounterDeleltedString">Лічильник видалено!</string>
+    <string name="CounterDonedString">Лічильник завершено!</string>
+    <string name="CounterUndonedString">Лічильник незавершено!</string>
+    <string name="NumCounterDeletedString">числовий лічильник видалено!</string>
+    <string name="TimeCounterDeletedString">лічильник часу видалено!</string>
+    <string name="NAMEhint">Назва: </string>
+    <string name="SUMMARYVALUEstring">Сумарне значення:</string>
+    <string name="HOURSstring">години</string>
+    <string name="MINUTESstring">хвилини</string>
+    <string name="SECONDSstring">секунди</string>
+    <string name="ANOTHERVARIABLEstring">Інша змінна:</string>
+    <string name="PRESSstring">(натисніть)</string>
+    <string name="NotificationReestablishedString">Повідомлення відновлені!</string>
+    <string name="SimpleTasksNotificationChannelIdentificator" translatable="false">Simple tasks</string>
+    <string name="TimeIsAlmostOutString">Час спливає!</string>
+    <string name="RepeatableTasksNotificationChannelIdentificator" translatable="false">Repeatable tasks</string>
+    <string name="RESTOREDsrting">Відновлено!</string>
+    <string name="TASKALREADYEXISTSstring">Це завдання вже існує!</string>
+    <string name="COUNTERALREADYEXISTSstring">Цей лічильник вже існує!</string>
+    <string name="EDITstring">Редагувати</string>
+    <string name="DONEstring">Виконано</string>
+    <string name="UNDONEstring">Не виконано</string>
+    <string name="DELETEstring">Видалити</string>
+    <string name="DELETECOMPLETELYstring">Видалено повністю</string>
+    <string name="REESTABLISHstring">Відновити</string>
+    <string name="NewNumCounter">Новий числовий лічильник</string>
+    <string name="NewTimeCounter">Новий лічильний часу</string>
+    <string name="NewStringValue">Нове строкове значення</string>
+    <string name="NewNumValue">Нове значення</string>
+    <string name="NewCounter">Новий лічильник</string>
+    <string name="NewSubtask">Нова підзадача</string>
+    <string name="NewSound">Новий звукозапис</string>
+    <string name="NewPicture">Нове фото</string>
+    <string name="NewImplementDate">Новий час виконання</string>
+    <string name="ApproveAction">Підтвердіть дію</string>
+    <string name="SETTINGSstring">Налаштування</string>
+    <string name="STATISTICSstring">Статистика</string>
+    <string name="SHOWALLHINTSstring">Показати всі підказки</string>
+    <string name="in_development">В розробці!</string>
+    <string name="WARNINGstring">Увага!</string>
+    <string name="OPENSETTINGSstring">відкрити налаштування</string>
+    <string name="DONOTSHOWAGAINstring">Більше не показувати</string>
+    <string name="PRIVACYPOLICYstring">Політика конфіденційності</string>
+    <string name="CONTINUEstring">продовжити</string>
+    <string name="PrivacyPolicyAgreementWarningString">натискаючи кнопку "продовжити" ви погоджуєтеся з політикою конфіденційності та з усім що в ній вказано</string>
+    <string name="NoInnternetConnectionString">Немає з’єднання з інтернетом!</string>
+    <string name="ConnectToInternetAndTryAgain">Будь ласка, підключіться до інтернету та спробуйте знову</string>
+    <string name="PHONENUMBERDELETEDstring">Номер телефону видалено</string>
+    <string name="COPIEDstring">Номер скопійовано у буфер обміну!</string>
+    <string name="PERMISSIONNOTGRANTEDstring">Дозвіл не надано!</string>
+    <string name="ADDPHONENUMBERstring">Додати телефонний номер:</string>
+    <string name="ChangeFront">Змінити головну панель</string>
+    <string name="SPEAKstring">Говоріть…</string>
+    <string name="SOUNDFILEISABSENTstring">Звуковий файл видалений або переміщений!</string>
+    <string name="NOTEDstring">прийнято!</string>
+    <string name="SimpleTaskTip">Ласкаво просимо до багатофункціонального організатора завдань!\nТут ви можете створити нове просте завдання, до якого можна додати
+    багато речей, таких як підзадачі, звукозаписи, різні терміни виконання тощо, просто натисніть кнопку «плюс»! Ви також можете
+    створити швидкий звукозапис, довго натискаючи ту ж саму кнопку «плюс».</string>
+    <string name="RepeatableTaskTip">У цьому розділі ви можете створити повторювані завдання.\n Вони мають ті ж самі можливості, що й прості завдання,
+        але замість того, щоб додавати час виконання вручну, ви можете налаштувати час, коли це завдання має повторюватися.</string>
+    <string name="CountersTip">Тут ви можете створити новий основний лічильник, до якого можна додати необмежену кількість додаткових лічильників, наприклад
+    числовий лічильник і лічильник часу, але будьте обережні - додавання занадто великого числа лічильників часу, наприклад, кілька тисяч, якщо ваш пристрій доволі старий або недостатньо потужний
+        може негативно вплинути на роботу додатка.</string>
+    <string name="StatisticsTip">У статистиці ви можете переглянути всі свої завдання, лічильники та інше.\n
+        У цьому розділі знаходиться те, що ви не завершили, у наступному — те, що ви завершили
+        а в останньому розділі - все, що ви коли-небудь створювали.
+        Зміни між простими завданнями, повторюваними завданнями та лічильниками здійснюються за допомогою меню у верхньому правому куті.</string>
+</resources>

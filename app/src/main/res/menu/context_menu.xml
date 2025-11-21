@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/change_item_in_context_menu"
+        android:title="@string/EDITstring"
+        android:icon="@drawable/ic_action_edit"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/doned_item_in_context_menu"
+        android:icon="@drawable/ic_action_done"
+        android:title="@string/DONEstring"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/undoned_item_in_context_menu"
+        android:icon="@drawable/ic_action_undone"
+        android:title="@string/UNDONEstring"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/delete_item_in_context_menu"
+        android:icon="@drawable/ic_action_bin"
+        android:title="@string/DELETEstring"
+        app:showAsAction="never" />
+    <item android:id="@+id/change_between_sound_and_text"
+
+        android:title="@string/ChangeFront"
+        app:showAsAction="never"/>
+</menu>

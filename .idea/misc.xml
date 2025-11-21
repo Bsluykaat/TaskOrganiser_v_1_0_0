@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_arrow.xml" value="0.2703125" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_continue.xml" value="0.2703125" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_continue_for_recorder.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_counter.xml" value="0.1046875" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_done_dark.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_edit.xml" value="0.2703125" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_pause.xml" value="0.2703125" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_pause_for_recorder.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_retry.xml" value="0.2703125" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_start_recording.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_start_recording_small.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_text.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_time.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_to_left_arrow.xml" value="0.14635416666666667" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable-anydpi/ic_action_to_right_arrow.xml" value="0.14635416666666667" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable/add_new_button_shape.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable/implementation_time_shape_bloodcolored_stroke_transparent.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable/round_shape.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable/shape_red_frame_thick_transparent.xml" value="0.2703125" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable/simple_task_shape_top.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable/splash_picture.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable/standart_press_animation.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable/subtask_shape_black_frame_transparent.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/drawable/subtask_shape_tomato_red_frame_transparent.xml" value="0.18020833333333333" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_app_settings_request.xml" value="0.4" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_counter_creating.xml" value="0.1640625" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_full_delete_request.xml" value="0.1640625" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_implement_date_picker.xml" value="0.1640625" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_num_counter_picker.xml" value="0.1640625" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_num_value_picker.xml" value="0.1640625" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_picture_picker.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_privacy_policy.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_quick_sound_picker.xml" value="0.25416666666666665" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_repeatable_task_creating.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_simple_task_creating.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_sound_picker.xml" value="0.536" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_splash.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_statistics.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_string_value_picker.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/activity_time_counter_picker.xml" value="0.264" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/content_fragment_simple_tasks_activity.xml" value="0.12360688956433637" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/content_simple_task_creating.xml" value="0.264" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_counters_activity.xml" value="0.12360688956433637" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_editable_phone_number.xml" value="0.4" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_editable_photo.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_editable_subtask.xml" value="0.15443840579710144" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_main.xml" value="0.1793478260869565" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_num_counter.xml" value="0.264" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_photo.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_simple_task.xml" value="0.264" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_simple_tasks_activity.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_statistics.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_time_counter.xml" value="0.1640625" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/fragment_tip.xml" value="0.2" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/layout/popup_tip.xml" value="0.264" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/menu/context_menu.xml" value="0.1640625" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/menu/menu_main.xml" value="0.264" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" value="0.1" />
+        <entry key="..\:/Users/U/AndroidStudioProjects/TaskOrganiser/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" value="0.1" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="1.8" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

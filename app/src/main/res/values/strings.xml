@@ -1,0 +1,135 @@
+<resources>
+    <string name="app_name">Task Organiser</string>
+    <string name="requestApplicationSettings">Unfortunately, due to the innovations that have appeared in new versions of Android,
+        the work of applications in the background stops over time. Since the correct work of this application
+        directly depends on this, it is recommended to enable autostart and change the Battery saver
+        settings to \"No restrictions\". Don\'t worry, this will increase your  energy consumption so irrelevant
+        that it will not actually affect the life of your device in any way. Also it is recommended to change \"Other permissions\"
+        and allow this application to be shown on lock screen, to show permanent notifications and to display pop-up windows while
+        running in the background, but that\'s at your discretion</string>
+    <string name="YouHaveChoseVideo">The size of photo is \n too large, or maybe \n you have chosen a video \n instead of an image. \n Unfortunately, adding videos \n is not available yet</string>
+    <string name="main_activity_title">Your plans, affairs and tasks</string>
+    <string name="title_activity_simple_task_creating">New task</string>
+    <string name="title_activity_repeatable_task_creating">New repeatable task</string>
+    <string name="ADDstring">ADD</string>
+    <string name="WHENstring">When:</string>
+    <string name="DESCRIPTIONstring">Description</string>
+    <string name="PRESSTOCHANGEstring">Press to change</string>
+    <string name="NAMEstring">Name</string>
+    <string name="SUBTASKSstring">Subtasks:</string>
+    <string name="ADDPHOTOstring">Add photo:</string>
+    <string name="ADDSOUNDTRACKstring">Add audio record:</string>
+    <string name="CREATEstring">Create</string>
+    <string name="title_activity_statistics">History/statistics</string>
+    <string name="CANCELstring">Cancel</string>
+    <string name="DELETEDstring">Deleted!</string>
+    <string name="DELETEDCOMPLETELYstring">Deleted completely!</string>
+    <string name="CANCELEDstring">Cancelled!</string>
+    <string name="APPLYstring">apply</string>
+    <string name="TASKDELETEDstring">Task deleted</string>
+    <string name="TASKDONEDstring">Task completed</string>
+    <string name="TASKUNDONEDstring">Task not completed</string>
+    <string name="IMPLEMENTATIONTIMEDELETEDstring">Implementation time deleted</string>
+    <string name="SUBTASKDELETEDstring">Subtask deleted</string>
+    <string name="PHOTODELETEDstring">Picture deleted</string>
+    <string name="SOUNDDELETEDstring">Sound record deleted</string>
+    <string name="FROMstring">from</string>
+    <string name="CHANGESAPPLIEDstring">Changes applied</string>
+    <string name="HINTSRESTORED">Hints restored!</string>
+    <string name="APPROVEstring">confirm</string>
+    <string name="AREYOUSURETODELETEstring">Are you sure you want to delete this completely?</string>
+    <string name="DATEstring">Date:</string>
+    <string name="TIMEstring">Time:</string>
+    <string name="REMAINSstring">Remains:</string>
+    <string name="YEARSstring">years</string>
+    <string name="MONTHSstring">months</string>
+    <string name="DAYSstring">days</string>
+    <string name="IfDateIsInvalidString">Please enter a valid date</string>
+    <string name="IfTimeIsInvalidString">Please enter the correct time</string>
+    <string name="PRIMALVALUEstring">Primary value:</string>
+    <string name="NEWVALUEstring">New value:</string>
+    <string name="OKstring" translatable="false">OK</string>
+    <string name="NEWNAMEstring">New name:</string>
+    <string name="days" translatable="false">DD</string>
+    <string name="colon" translatable="false">:</string>
+    <string name="hours" translatable="false">HH</string>
+    <string name="minutes" translatable="false">MM</string>
+    <string name="seconds" translatable="false">SS</string>
+    <string name="MAKEPHOTOstring">make photo</string>
+    <string name="CHOOSEFROMGALLERYstring">choose from gallery</string>
+    <string name="CameraIsAbsent">There is no camera on your device :(</string>
+    <string name="NumericCountingBeginning" translatable="false">00 : 00</string>
+    <string name="ExtendedNumericCountingBeginning" translatable="false">00 : 00 : 00</string>
+    <string name="RecordingButtonInstructions">Press and hold the button to start recording, and release when finished</string>
+    <string name="SOUNDISABSENTstring">Sound record has not been added!</string>
+    <string name="PHOTOISABSENTstring">Photo \n has been deleted \n or moved!</string>
+    <string name="CounterDeleltedString">Counter deleted!</string>
+    <string name="CounterDonedString">Counter completed!</string>
+    <string name="CounterUndonedString">Counter uncompleted!</string>
+    <string name="NumCounterDeletedString">Num counter deleted!</string>
+    <string name="TimeCounterDeletedString">Time counter deleted!</string>
+    <string name="NAMEhint">Name: </string>
+    <string name="SUMMARYVALUEstring">Summary value:</string>
+    <string name="HOURSstring">hours</string>
+    <string name="MINUTESstring">minutes</string>
+    <string name="SECONDSstring">seconds</string>
+    <string name="ANOTHERVARIABLEstring">Another variable:</string>
+    <string name="PRESSstring">(press)</string>
+    <string name="NotificationReestablishedString">Notifications restored!</string>
+    <string name="SimpleTasksNotificationChannelIdentificator" translatable="false">Simple tasks</string>
+    <string name="TimeIsAlmostOutString">Time is running out!</string>
+    <string name="RepeatableTasksNotificationChannelIdentificator" translatable="false">Repeatable tasks</string>
+    <string name="RESTOREDsrting">Restored!</string>
+    <string name="TASKALREADYEXISTSstring">This task already exists!</string>
+    <string name="COUNTERALREADYEXISTSstring">This counter already exists!</string>
+    <string name="EDITstring">Edit</string>
+    <string name="DONEstring">Completed</string>
+    <string name="UNDONEstring">Not completed</string>
+    <string name="DELETEstring">Delete</string>
+    <string name="DELETECOMPLETELYstring">Delete completely</string>
+    <string name="REESTABLISHstring">Restore</string>
+    <string name="NewNumCounter">New num counter</string>
+    <string name="NewTimeCounter">New time counter</string>
+    <string name="NewStringValue">New string value</string>
+    <string name="NewNumValue">New value</string>
+    <string name="NewCounter">New counter</string>
+    <string name="NewSubtask">New subtask</string>
+    <string name="NewSound">New sound record</string>
+    <string name="NewPicture">New picture</string>
+    <string name="NewImplementDate">New implementation time</string>
+    <string name="ApproveAction">Confirm action</string>
+    <string name="SETTINGSstring">Settings</string>
+    <string name="STATISTICSstring">Statistics</string>
+    <string name="SHOWALLHINTSstring">Show all hints</string>
+    <string name="in_development">In development!</string>
+    <string name="WARNINGstring">Warning!</string>
+    <string name="OPENSETTINGSstring">open settings</string>
+    <string name="DONOTSHOWAGAINstring">Do not show again</string>
+    <string name="PRIVACYPOLICYstring">Privacy policy</string>
+    <string name="CONTINUEstring">continue</string>
+    <string name="PrivacyPolicyAgreementWarningString">by clicking \"continue\" you agree to the privacy policy and everything that is specified in it</string>
+    <string name="NoInnternetConnectionString">No internet connection!</string>
+    <string name="ConnectToInternetAndTryAgain">Please, connect to the internet and try again</string>
+    <string name="PHONENUMBERDELETEDstring">Phone number deleted</string>
+    <string name="COPIEDstring">Number copied to clipboard!</string>
+    <string name="PERMISSIONNOTGRANTEDstring">Permission not granted!</string>
+    <string name="ADDPHONENUMBERstring">Add phone number:</string>
+    <string name="KiloBytes" translatable="false">Kb</string>
+    <string name="NumericSizeCountingBeginning" translatable="false">0.0</string>
+    <string name="ChangeFront">Change Front</string>
+    <string name="SPEAKstring">Speak…</string>
+    <string name="SOUNDFILEISABSENTstring">Sound file is deleted or moved!</string>
+    <string name="NOTEDstring">noted!</string>
+    <string name="SimpleTaskTip">Welcome to the Multifunctional Task Organiser!\nHere you can create a new simple task in which you can add
+    many things such as subtasks, sound records, different lead times and so on, just hit the \"plus\" button! Also you can
+    create a quick sound record by long pressing the same \"plus\" button</string>
+    <string name="RepeatableTaskTip">In this section you can create a repeatable tasks.\n It has the same features that simple tasks has,
+        but instead of adding lead times manually you can configure at what time this task should be repeated.</string>
+    <string name="CountersTip">Here you can create a new main counter in which you can add unlimited subcounters such as
+    num counter and time counter, but be careful - adding too many time counters, several thousands for example, if your device is too old or not powerful enough
+        may negatively affect the operation of the application.</string>
+    <string name="StatisticsTip">In statistics you can view all your tasks, counters and other things.\n
+        In this section there are what you have uncompleted, in next there are what you have completed
+        and in last section - all what you have ever created.
+        Changes between simple tasks, repeatable tasks and counters are made using the menu in the upper right corner.</string>
+</resources>

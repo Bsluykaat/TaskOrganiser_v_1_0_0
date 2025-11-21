@@ -1,0 +1,525 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/time_counter_main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="5dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_red_frame_thick_transparent">
+
+        <LinearLayout
+            android:id="@+id/CounterLayoutInTimeCounter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="5dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toTopOf="@id/name_text_view_in_time_counter"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/days_text_view_in_time_counter"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:textSize="23dp" />
+
+            <TextView
+                android:layout_width="10dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="5dp"
+                android:text=":"
+                android:textSize="30dp" />
+
+            <TextView
+                android:id="@+id/hours_text_view_in_time_counter"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:textSize="23dp" />
+
+            <TextView
+                android:layout_width="10dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="5dp"
+                android:text=":"
+                android:textSize="30dp" />
+
+            <TextView
+                android:id="@+id/minutes_text_view_in_time_counter"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:textSize="23dp" />
+
+            <TextView
+                android:layout_width="10dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="5dp"
+                android:text=":"
+                android:textSize="30dp" />
+
+            <TextView
+                android:id="@+id/seconds_text_view_in_time_counter"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:textSize="23dp" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/expand_button_in_time_counter"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginEnd="16dp"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_action_expand"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:targetApi="lollipop" />
+
+        <TextView
+            android:id="@+id/name_text_view_in_time_counter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="19dp"
+            android:layout_marginEnd="19dp"
+            android:layout_marginBottom="10dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:hint="@string/NAMEhint"
+            android:maxWidth="250dp"
+            android:minWidth="160dp"
+            android:textSize="23dp"
+            app:layout_constraintBottom_toTopOf="@id/up_divider_in_time_counter"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/CounterLayoutInTimeCounter" />
+
+        <View
+            android:id="@+id/up_divider_in_time_counter"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_margin="10dp"
+            android:background="@color/dividerColor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/name_text_view_in_time_counter" />
+
+        <TextView
+            android:id="@+id/summaryValueTextViewInTimeCounter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/SUMMARYVALUEstring"
+            android:textSize="21dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/up_divider_in_time_counter" />
+
+        <LinearLayout
+            android:id="@+id/summaryValueCounterInTimeCounter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginBottom="5dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toTopOf="@id/control_panel_in_time_counter"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/summaryValueTextViewInTimeCounter">
+
+            <TextView
+                android:id="@+id/summary_days_text_view_in_time_counter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/black"
+                android:textSize="17dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="@string/DAYSstring"
+                android:textColor="@color/black"
+                android:textSize="17dp" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:background="@color/dividerColor" />
+
+            <TextView
+                android:id="@+id/summary_hours_text_view_in_time_counter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/black"
+                android:textSize="17dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="@string/HOURSstring"
+                android:textColor="@color/black"
+                android:textSize="17dp" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:background="@color/dividerColor" />
+
+            <TextView
+                android:id="@+id/summary_minutes_text_view_in_time_counter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/black"
+                android:textSize="17dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="@string/MINUTESstring"
+                android:textColor="@color/black"
+                android:textSize="17dp" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:background="@color/dividerColor" />
+
+            <TextView
+                android:id="@+id/summary_seconds_text_view_in_time_counter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/black"
+                android:textSize="17dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="@string/SECONDSstring"
+                android:textColor="@color/black"
+                android:textSize="17dp" />
+        </LinearLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/control_panel_in_time_counter"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/summaryValueCounterInTimeCounter">
+
+            <View
+                android:id="@+id/down_divider_in_time_counter"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginTop="1dp"
+                android:background="@color/dividerColor"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@+id/button_decrease_by_10_seconds"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="60dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="3dp"
+                android:text="-10"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/seconds_unit_text_view"
+                app:layout_constraintEnd_toStartOf="@id/button_decrease_by_1_second"
+                app:layout_constraintTop_toTopOf="@id/seconds_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop" />
+
+            <Button
+                android:id="@+id/button_decrease_by_10_minutes"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="60dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="3dp"
+                android:text="-10"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/minutes_unit_text_view"
+                app:layout_constraintEnd_toStartOf="@id/button_decrease_by_1_minute"
+                app:layout_constraintTop_toTopOf="@id/minutes_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_decrease_by_10_hours"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="60dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="3dp"
+                android:text="-10"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/hours_unit_text_view"
+                app:layout_constraintEnd_toStartOf="@id/button_decrease_by_1_hour"
+                app:layout_constraintTop_toTopOf="@id/hours_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <ImageButton
+                android:id="@+id/button_pause_or_continue_in_time_counter"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="55dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="3dp"
+                android:src="@drawable/ic_action_pause"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/days_unit_text_view"
+                app:layout_constraintEnd_toStartOf="@id/button_decrease_by_1_day"
+                app:layout_constraintTop_toTopOf="@id/days_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_decrease_by_1_second"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="-1"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/seconds_unit_text_view"
+                app:layout_constraintEnd_toStartOf="@id/seconds_unit_text_view"
+                app:layout_constraintTop_toTopOf="@id/seconds_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_decrease_by_1_minute"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="-1"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/minutes_unit_text_view"
+                app:layout_constraintEnd_toStartOf="@id/minutes_unit_text_view"
+                app:layout_constraintTop_toTopOf="@id/minutes_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_decrease_by_1_hour"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="-1"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/hours_unit_text_view"
+                app:layout_constraintEnd_toStartOf="@id/hours_unit_text_view"
+                app:layout_constraintTop_toTopOf="@id/hours_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_decrease_by_1_day"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="-1"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/days_unit_text_view"
+                app:layout_constraintEnd_toStartOf="@id/days_unit_text_view"
+                app:layout_constraintTop_toTopOf="@id/days_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <TextView
+                android:id="@+id/seconds_unit_text_view"
+                android:layout_width="110dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:text="@string/SECONDSstring"
+                android:textSize="23dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/down_divider_in_time_counter" />
+
+            <TextView
+                android:id="@+id/minutes_unit_text_view"
+                android:layout_width="110dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:gravity="center"
+                android:text="@string/MINUTESstring"
+                android:textSize="23dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/seconds_unit_text_view" />
+
+            <TextView
+                android:id="@+id/hours_unit_text_view"
+                android:layout_width="110dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:gravity="center"
+                android:text="@string/HOURSstring"
+                android:textSize="23dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/minutes_unit_text_view" />
+
+            <TextView
+                android:id="@+id/days_unit_text_view"
+                android:layout_width="110dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="21dp"
+                android:gravity="center"
+                android:text="@string/DAYSstring"
+                android:textSize="23dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/hours_unit_text_view" />
+
+            <Button
+                android:id="@+id/button_increase_by_1_second"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="+1"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/seconds_unit_text_view"
+                app:layout_constraintStart_toEndOf="@id/seconds_unit_text_view"
+                app:layout_constraintTop_toTopOf="@id/seconds_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_increase_by_1_minute"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="+1"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/minutes_unit_text_view"
+                app:layout_constraintStart_toEndOf="@id/minutes_unit_text_view"
+                app:layout_constraintTop_toTopOf="@id/minutes_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_increase_by_1_hour"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="+1"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/hours_unit_text_view"
+                app:layout_constraintStart_toEndOf="@id/hours_unit_text_view"
+                app:layout_constraintTop_toTopOf="@id/hours_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_increase_by_1_day"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="+1"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/days_unit_text_view"
+                app:layout_constraintStart_toEndOf="@id/days_unit_text_view"
+                app:layout_constraintTop_toTopOf="@id/days_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_increase_by_10_seconds"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="60dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="3dp"
+                android:text="+10"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/seconds_unit_text_view"
+                app:layout_constraintStart_toEndOf="@id/button_increase_by_1_second"
+                app:layout_constraintTop_toTopOf="@id/seconds_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_increase_by_10_minutes"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="60dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="3dp"
+                android:text="+10"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/minutes_unit_text_view"
+                app:layout_constraintStart_toEndOf="@id/button_increase_by_1_minute"
+                app:layout_constraintTop_toTopOf="@id/minutes_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <Button
+                android:id="@+id/button_increase_by_10_hours"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="60dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="3dp"
+                android:text="+10"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/hours_unit_text_view"
+                app:layout_constraintStart_toEndOf="@id/button_increase_by_1_hour"
+                app:layout_constraintTop_toTopOf="@id/hours_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+
+            <ImageButton
+                android:id="@+id/button_delete_in_time_counter"
+                style="@style/ButtonStyleBorderless"
+                android:layout_width="55dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="3dp"
+                android:src="@drawable/ic_action_bin"
+                android:textSize="16dp"
+                app:layout_constraintBottom_toBottomOf="@id/days_unit_text_view"
+                app:layout_constraintStart_toEndOf="@id/button_increase_by_1_day"
+                app:layout_constraintTop_toTopOf="@id/days_unit_text_view"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

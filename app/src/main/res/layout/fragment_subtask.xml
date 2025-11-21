@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/subtask_main_layout"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:clickable="true"
+    android:focusable="true"
+    android:padding="5dp">
+
+    <RelativeLayout
+        android:id="@+id/subtask_visible_layout"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/subtask_shape_black_frame_transparent"
+        android:minHeight="50dp">
+
+        <TextView
+            android:id="@+id/subtask_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:layout_margin="10dp"
+            android:textColor="@color/Accent"
+            android:textSize="21dp" />
+    </RelativeLayout>
+</FrameLayout>

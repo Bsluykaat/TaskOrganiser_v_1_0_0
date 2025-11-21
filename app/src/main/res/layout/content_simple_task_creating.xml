@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/simple_task_creating_instrumental_layout"
+            android:clickable="true"
+            android:focusable="true">
+
+            <RelativeLayout
+                android:id="@+id/sound_layout_in_simple_task_creation"
+                android:layout_width="230dp"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="77dp"
+                android:visibility="invisible">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/recording_layout_in_simple_task_creation"
+                    android:layout_width="230dp"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true">
+
+                    <TextView
+                        android:id="@+id/counter_of_recording_time_in_simple_task_creation"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/ExtendedNumericCountingBeginning"
+                        android:textSize="23dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/counter_of_recording_size_in_simple_task_creation"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="25dp"
+                        android:text="@string/NumericSizeCountingBeginning"
+                        android:textSize="23dp"
+                        app:layout_constraintEnd_toStartOf="@id/KiloBytesTextView"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/KiloBytesTextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/KiloBytes"
+                        android:textSize="23dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+
+                    <ImageButton
+                        android:id="@+id/start_recording_button_in_simple_task_creation"
+                        style="@style/Widget.AppCompat.Button.Borderless"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="10dp"
+                        android:background="?android:selectableItemBackgroundBorderless"
+                        android:src="@drawable/ic_action_start_recording"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/counter_of_recording_time_in_simple_task_creation"
+                        tools:targetApi="lollipop" />
+
+                    <ImageButton
+                        android:id="@+id/pause_or_continue_recording_button_in_simple_task_creation"
+                        style="@style/Widget.AppCompat.Button.Borderless"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="25dp"
+                        android:background="?android:selectableItemBackgroundBorderless"
+                        android:src="@drawable/ic_action_pause_for_recorder"
+                        android:visibility="invisible"
+                        app:layout_constraintEnd_toStartOf="@id/complete_recording_button_in_simple_task_creation"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/counter_of_recording_time_in_simple_task_creation"
+                        tools:targetApi="lollipop" />
+
+                    <ImageButton
+                        android:id="@+id/complete_recording_button_in_simple_task_creation"
+                        style="@style/Widget.AppCompat.Button.Borderless"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_marginStart="25dp"
+                        android:layout_marginTop="10dp"
+                        android:background="?android:selectableItemBackgroundBorderless"
+                        android:src="@drawable/ic_action_done_dark"
+                        android:visibility="invisible"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/pause_or_continue_recording_button_in_simple_task_creation"
+                        app:layout_constraintTop_toBottomOf="@id/counter_of_recording_time_in_simple_task_creation"
+                        tools:targetApi="lollipop" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/player_layout_simple_task_creation"
+                    android:layout_width="230dp"
+                    android:layout_height="1dp"
+                    android:layout_centerVertical="true">
+
+                    <SeekBar
+                        android:id="@+id/seek_bar_in_simple_task"
+                        android:layout_width="230dp"
+                        android:layout_height="30dp"
+                        android:layout_marginTop="5dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/pause_or_continue_playing_in_simple_task" />
+
+                    <ImageButton
+                        android:id="@+id/pause_or_continue_playing_in_simple_task"
+                        style="@style/Widget.AppCompat.Button.Borderless"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_marginStart="5dp"
+                        android:background="?android:selectableItemBackgroundBorderless"
+                        android:src="@drawable/ic_action_continue"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:targetApi="lollipop" />
+
+                    <TextView
+                        android:id="@+id/counter_of_playing_time_in_simple_task"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="@string/ExtendedNumericCountingBeginning"
+                        android:textSize="21dp"
+                        app:layout_constraintBottom_toBottomOf="@id/pause_or_continue_playing_in_simple_task"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="@id/pause_or_continue_playing_in_simple_task" />
+
+                    <ImageButton
+                        android:id="@+id/delete_recording_in_simple_task_creation"
+                        style="@style/Widget.AppCompat.Button.Borderless"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_marginEnd="5dp"
+                        android:background="?android:selectableItemBackgroundBorderless"
+                        android:src="@drawable/ic_action_bin"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:targetApi="lollipop" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </RelativeLayout>
+
+            <ImageButton
+                android:id="@+id/change_between_sound_and_text_button"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_alignTop="@id/name_of_new_simple_task"
+                android:layout_alignBottom="@id/name_of_new_simple_task"
+                android:layout_marginStart="30dp"
+                android:layout_toEndOf="@id/name_of_new_simple_task"
+                android:background="?android:selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_action_sound"
+                tools:targetApi="lollipop" />
+
+            <EditText
+                android:id="@+id/name_of_new_simple_task"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="100dp"
+                android:layout_marginBottom="20dp"
+                android:visibility="visible"
+                android:hint="@string/NAMEstring" />
+
+            <EditText
+                android:id="@+id/description_of_new_simple_task"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/name_of_new_simple_task"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:hint="@string/DESCRIPTIONstring" />
+
+            <TextView
+                android:id="@+id/WHENtextViewInCreateNewSimpleTask"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/description_of_new_simple_task"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="10dp"
+                android:text="@string/WHENstring"
+                android:textSize="30dp" />
+
+            <LinearLayout
+                android:id="@+id/ContainerOfImplementationTimeFragments"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/WHENtextViewInCreateNewSimpleTask"
+                android:layout_centerHorizontal="true"
+                android:layout_marginEnd="50dp"
+                android:orientation="vertical" />
+
+            <RelativeLayout
+                android:id="@+id/ButtonToAddNewImplementationTime"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_below="@id/ContainerOfImplementationTimeFragments"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="50dp"
+                android:background="@drawable/add_new_button_shape">
+
+                <FrameLayout
+                    android:id="@+id/clickable_to_add_new_implementation_time"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    style="@style/AddNewButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="@string/ADDstring"
+                    android:textSize="24dp" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/SUBTASKStextViewInCreateNewSimpleTask"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_below="@id/ButtonToAddNewImplementationTime"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/SUBTASKSstring"
+                android:textSize="30dp" />
+
+            <LinearLayout
+                android:id="@+id/ContainerOfSubtasksFragments"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/SUBTASKStextViewInCreateNewSimpleTask"
+                android:layout_centerHorizontal="true"
+                android:layout_marginEnd="50dp"
+                android:orientation="vertical" />
+
+            <RelativeLayout
+                android:id="@+id/ButtonToAddNewSubtask"
+                android:layout_width="250dp"
+                android:layout_height="50dp"
+                android:layout_below="@id/ContainerOfSubtasksFragments"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="50dp"
+                android:background="@drawable/add_new_button_shape">
+
+                <FrameLayout
+                    android:id="@+id/clickable_to_add_new_subtask"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    style="@style/AddNewButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="@string/ADDstring"
+                    android:textSize="24dp"/>
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/ADDPHOTOtextViewInCreateNewSimpleTask"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ButtonToAddNewSubtask"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/ADDPHOTOstring"
+                android:textSize="30dp" />
+
+            <LinearLayout
+                android:id="@+id/ContainerOfPhotoFragments"
+                android:layout_width="380dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ADDPHOTOtextViewInCreateNewSimpleTask"
+                android:layout_centerHorizontal="true"
+                android:layout_marginEnd="50dp"
+                android:orientation="vertical" />
+
+            <RelativeLayout
+                android:id="@+id/ButtonToAddNewPhoto"
+                android:layout_width="380dp"
+                android:layout_height="250dp"
+                android:layout_below="@id/ContainerOfPhotoFragments"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="50dp"
+                android:background="@drawable/add_new_button_shape">
+
+                <FrameLayout
+                    android:id="@+id/clickable_to_add_new_photo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    style="@style/AddNewButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="@string/ADDstring"
+                    android:textColor="@color/mostLightGrey"
+                    android:textSize="24sp"/>
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/ADDSOUNDTRACKtextViewInCreateNewSimpleTask"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ButtonToAddNewPhoto"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/ADDSOUNDTRACKstring"
+                android:textSize="30dp" />
+
+            <LinearLayout
+                android:id="@+id/ContainerOfSoundFragments"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ADDSOUNDTRACKtextViewInCreateNewSimpleTask"
+                android:layout_centerHorizontal="true"
+                android:layout_marginEnd="50dp"
+                android:orientation="vertical" />
+
+            <RelativeLayout
+                android:id="@+id/ButtonToAddNewSoundtrack"
+                android:layout_width="380dp"
+                android:layout_height="70dp"
+                android:layout_below="@id/ContainerOfSoundFragments"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="50dp"
+                android:background="@drawable/add_new_button_shape">
+
+                <FrameLayout
+                    android:id="@+id/clickable_to_add_new_soundtrack"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    style="@style/AddNewButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="@string/ADDstring"
+                    android:textColor="@color/mostLightGrey"
+                    android:textSize="24dp"/>
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/ADDPHONENUMBERtextViewInCreateNewSimpleTask"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ButtonToAddNewSoundtrack"
+                android:layout_centerHorizontal="true"
+                android:gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/ADDPHONENUMBERstring"
+                android:textSize="30dp" />
+
+            <LinearLayout
+                android:id="@+id/ContainerOfPhoneNumbersFragments"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ADDPHONENUMBERtextViewInCreateNewSimpleTask"
+                android:layout_centerHorizontal="true"
+                android:layout_marginEnd="50dp"
+                android:orientation="vertical" />
+
+            <RelativeLayout
+                android:id="@+id/ButtonToAddNewPhoneNumber"
+                android:layout_width="380dp"
+                android:layout_height="50dp"
+                android:layout_below="@id/ContainerOfPhoneNumbersFragments"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="50dp"
+                android:background="@drawable/add_new_button_shape">
+
+                <FrameLayout
+                    android:id="@+id/clickable_to_add_new_phone_number"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    style="@style/AddNewButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="@string/ADDstring"
+                    android:textColor="@color/mostLightGrey"
+                    android:textSize="24dp"/>
+            </RelativeLayout>
+
+            <Button
+                style="@style/ButtonStyle"
+                android:id="@+id/create_button_in_create_new_simple_task"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ButtonToAddNewPhoneNumber"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="70dp"
+                android:layout_marginBottom="150dp"
+                android:text="@string/CREATEstring"
+                android:textSize="14dp" />
+        </RelativeLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/num_counter_main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="5dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/subtask_shape_black_frame_transparent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/num_counter_count_and_quick_control_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="55dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/main_count_text_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="25"
+                android:textColor="@color/black"
+                android:textSize="28dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@+id/decrement_button_in_num_counter"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minWidth="50dp"
+                android:layout_marginEnd="10dp"
+                android:text="-"
+                android:textColor="@color/ultraLightGrey"
+                android:textSize="16dp"
+                android:background="?android:selectableItemBackgroundBorderless"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/main_count_text_view"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:targetApi="lollipop" />
+
+            <Button
+                android:id="@+id/increment_button_in_num_counter"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:minWidth="50dp"
+                android:text="+"
+                android:textColor="@color/ultraLightGrey"
+                android:textSize="16dp"
+                android:background="?android:selectableItemBackgroundBorderless"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/main_count_text_view"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:targetApi="lollipop" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ImageButton
+            android:id="@+id/expand_button_in_num_counter"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginTop="19dp"
+            android:layout_marginEnd="16dp"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_action_expand"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:targetApi="lollipop" />
+
+        <TextView
+            android:id="@+id/name_text_view_in_num_counter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="19dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="10dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:hint="@string/NAMEstring"
+            android:maxWidth="250dp"
+            android:minWidth="160dp"
+            android:textSize="23dp"
+            app:layout_constraintBottom_toTopOf="@id/control_panel_in_num_counter"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/num_counter_count_and_quick_control_layout" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/control_panel_in_num_counter"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/name_text_view_in_num_counter">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginTop="1dp"
+                android:background="@color/dividerColor"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/controlButtonsLayoutInNumCounter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <Button
+                    android:id="@+id/button_increase_for_1_in_num_counter"
+                    style="@style/ButtonStyleBorderless"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="5dp"
+                    android:background="?android:selectableItemBackgroundBorderless"
+                    android:text="+1"
+                    android:textSize="16dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:targetApi="lollipop" />
+
+                <Button
+                    android:id="@+id/button_decrease_for_1_in_num_counter"
+                    style="@style/ButtonStyleBorderless"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="5dp"
+                    android:text="-1"
+                    android:textSize="16dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/button_increase_for_1_in_num_counter"
+                    android:background="?android:selectableItemBackgroundBorderless"
+                    tools:targetApi="lollipop"/>
+
+                <Button
+                    android:id="@+id/button_increase_for_5_in_num_counter"
+                    style="@style/ButtonStyleBorderless"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:background="?android:selectableItemBackgroundBorderless"
+                    android:text="+5"
+                    android:textSize="16dp"
+                    app:layout_constraintStart_toEndOf="@id/button_increase_for_1_in_num_counter"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:targetApi="lollipop" />
+
+                <Button
+                    android:id="@+id/button_decrease_for_5_in_num_counter"
+                    style="@style/ButtonStyleBorderless"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:text="-5"
+                    android:textSize="16dp"
+                    app:layout_constraintStart_toEndOf="@id/button_decrease_for_1_in_num_counter"
+                    app:layout_constraintTop_toBottomOf="@id/button_increase_for_5_in_num_counter"
+                    android:background="?android:selectableItemBackgroundBorderless"
+                    tools:targetApi="lollipop"/>
+
+                <Button
+                    android:id="@+id/button_increase_for_10_in_num_counter"
+                    style="@style/ButtonStyleBorderless"
+                    android:layout_width="61dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:text="+10"
+                    android:textSize="16dp"
+                    app:layout_constraintStart_toEndOf="@id/button_increase_for_5_in_num_counter"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:background="?android:selectableItemBackgroundBorderless"
+                    tools:targetApi="lollipop"/>
+
+                <Button
+                    android:id="@+id/button_decrease_for_10_in_num_counter"
+                    style="@style/ButtonStyleBorderless"
+                    android:layout_width="61dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:text="-10"
+                    android:textSize="16dp"
+                    app:layout_constraintStart_toEndOf="@id/button_decrease_for_5_in_num_counter"
+                    app:layout_constraintTop_toBottomOf="@id/button_increase_for_10_in_num_counter"
+                    android:background="?android:selectableItemBackgroundBorderless"
+                    tools:targetApi="lollipop"/>
+
+                <Button
+                    android:id="@+id/button_increase_for_100_in_num_counter"
+                    style="@style/ButtonStyleBorderless"
+                    android:layout_width="69dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:text="+100"
+                    android:textSize="16dp"
+                    app:layout_constraintStart_toEndOf="@id/button_increase_for_10_in_num_counter"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:background="?android:selectableItemBackgroundBorderless"
+                    tools:targetApi="lollipop"/>
+
+                <Button
+                    android:id="@+id/button_decrease_for_100_in_num_counter"
+                    style="@style/ButtonStyleBorderless"
+                    android:layout_width="69dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:text="-100"
+                    android:textSize="16dp"
+                    app:layout_constraintStart_toEndOf="@id/button_decrease_for_10_in_num_counter"
+                    app:layout_constraintTop_toBottomOf="@id/button_increase_for_100_in_num_counter"
+                    android:background="?android:selectableItemBackgroundBorderless"
+                    tools:targetApi="lollipop"/>
+
+                <Button
+                    android:id="@+id/button_increase_for_1000_in_num_counter"
+                    style="@style/ButtonStyleBorderless"
+                    android:layout_width="79dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:minWidth="0dp"
+                    android:text="+1000"
+                    android:textSize="16dp"
+                    app:layout_constraintStart_toEndOf="@id/button_increase_for_100_in_num_counter"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:background="?android:selectableItemBackgroundBorderless"
+                    tools:targetApi="lollipop"/>
+
+                <Button
+                    android:id="@+id/button_decrease_for_1000_in_num_counter"
+                    style="@style/ButtonStyleBorderless"
+                    android:layout_width="79dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:text="-1000"
+                    android:textSize="16dp"
+                    app:layout_constraintStart_toEndOf="@id/button_decrease_for_100_in_num_counter"
+                    app:layout_constraintTop_toBottomOf="@id/button_increase_for_1000_in_num_counter"
+                    android:background="?android:selectableItemBackgroundBorderless"
+                    tools:targetApi="lollipop"/>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <View
+                android:id="@+id/bottomDividerInNumCounter"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="10dp"
+                android:background="@color/dividerColor"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/controlButtonsLayoutInNumCounter" />
+
+            <TextView
+                android:id="@+id/AnotherVariableTextView"
+                android:layout_width="wrap_content"
+                android:maxWidth="140dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:text="@string/ANOTHERVARIABLEstring"
+                android:textColor="@color/black"
+                android:textSize="21dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/bottomDividerInNumCounter" />
+
+            <TextView
+                android:id="@+id/another_variable_picker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="10dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:hint="@string/PRESSstring"
+                android:maxWidth="160dp"
+                android:textColor="@color/black"
+                android:textSize="23dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/AnotherVariableTextView"
+                app:layout_constraintTop_toBottomOf="@id/bottomDividerInNumCounter" />
+
+            <ImageButton
+                android:id="@+id/button_delete_in_num_counter"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="55dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="5dp"
+                android:src="@drawable/ic_action_bin"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:background="?android:selectableItemBackgroundBorderless"
+                tools:targetApi="lollipop"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

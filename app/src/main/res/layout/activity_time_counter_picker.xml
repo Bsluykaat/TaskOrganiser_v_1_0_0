@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/TimerUnitsLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="25dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <EditText
+            android:id="@+id/days_edit_text_in_timer_units"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:hint="@string/days"
+            android:inputType="phone"
+            android:textSize="21dp"
+            android:theme="@style/Theme.TaskOrganiser"/>
+
+        <TextView
+            android:layout_width="10dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="5dp"
+            android:text="@string/colon"
+            android:textSize="30dp" />
+
+        <EditText
+            android:id="@+id/hours_edit_text_in_timer_units"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:hint="@string/hours"
+            android:inputType="phone"
+            android:textSize="21dp"
+            android:theme="@style/Theme.TaskOrganiser"/>
+
+        <TextView
+            android:layout_width="10dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="5dp"
+            android:text="@string/colon"
+            android:textSize="30dp" />
+
+        <EditText
+            android:id="@+id/minutes_edit_text_in_timer_units"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:hint="@string/minutes"
+            android:inputType="phone"
+            android:textSize="21dp"
+            android:theme="@style/Theme.TaskOrganiser"/>
+
+        <TextView
+            android:layout_width="10dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="5dp"
+            android:text="@string/colon"
+            android:textSize="30dp" />
+
+        <EditText
+            android:id="@+id/seconds_edit_text_in_timer_units"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:hint="@string/seconds"
+            android:inputType="phone"
+            android:textSize="21dp"
+            android:theme="@style/Theme.TaskOrganiser"/>
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/name_getter_in_time_counter_picker"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="25dp"
+        android:hint="@string/NAMEstring"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/TimerUnitsLayout"
+        android:theme="@style/Theme.TaskOrganiser"/>
+
+    <Button
+        android:id="@+id/add_button_in_time_counter_picker"
+        style="@style/ButtonStyleBorderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="19dp"
+        android:text="@string/ADDstring"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/name_getter_in_time_counter_picker" />
+
+    <Button
+        android:id="@+id/cancel_button_in_time_counter_picker"
+        style="@style/ButtonStyleBorderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="19dp"
+        android:layout_marginTop="30dp"
+        android:text="@string/CANCELstring"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/name_getter_in_time_counter_picker" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.kerumitbsl.taskorganiser">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.QUICKBOOT_POWERON" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="com.google.android.apps.photos.permission.GOOGLE_PHOTOS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.GET_PACKAGE_SIZE" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:name=".AppManager"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:screenOrientation="portrait"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TaskOrganiser">
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-5568142015208634~8105525380" />
+
+        <activity
+            android:name=".StatisticsActivity"
+            android:exported="true"
+            android:label="@string/title_activity_statistics"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.NoActionBar" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:screenOrientation="unspecified"
+            android:theme="@style/SplashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".pickers.QuickSoundPickerActivity"
+            android:exported="true"
+            android:label=""
+            android:screenOrientation="portrait"
+            android:theme="@style/Transparent"/>
+        <activity
+            android:name=".SimpleTaskCreatingActivity"
+            android:exported="true"
+            android:label="@string/title_activity_simple_task_creating"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.NoActionBar" />
+        <activity
+            android:name=".RepeatableTaskCreatingActivity"
+            android:exported="true"
+            android:label="@string/title_activity_repeatable_task_creating"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.NoActionBar" />
+        <activity
+            android:name=".CounterCreatingActivity"
+            android:exported="true"
+            android:label="@string/NewCounter"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.Dialog" />
+        <activity
+            android:name=".pickers.TimeCounterPicker"
+            android:exported="true"
+            android:label="@string/NewTimeCounter"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.Dialog" />
+        <activity
+            android:name=".pickers.StringValuePicker"
+            android:exported="true"
+            android:label="@string/NewStringValue"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.Dialog" />
+        <activity
+            android:name=".pickers.SoundPicker"
+            android:exported="true"
+            android:label="@string/NewSound"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.Dialog" />
+        <activity
+            android:name=".pickers.PrivacyPolicyActivity"
+            android:exported="true"
+            android:label="@string/PRIVACYPOLICYstring"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".pickers.PicturePicker"
+            android:exported="true"
+            android:label="@string/NewPicture"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.Dialog" />
+        <activity
+            android:name=".pickers.NumValuePicker"
+            android:exported="true"
+            android:label="@string/NewNumValue"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.Dialog" />
+        <activity
+            android:name=".pickers.NumCounterPicker"
+            android:exported="true"
+            android:label="@string/NewNumCounter"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.Dialog" />
+        <activity
+            android:name=".pickers.ImplementDatePicker"
+            android:exported="true"
+            android:label="@string/NewImplementDate"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.Dialog" />
+        <activity
+            android:name=".pickers.FullDeleteRequest"
+            android:exported="true"
+            android:label="@string/ApproveAction"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.Dialog" />
+        <activity
+            android:name=".pickers.AppSettingsRequest"
+            android:exported="true"
+            android:label="@string/WARNINGstring"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.Dialog" />
+
+        <receiver
+            android:name=".functionalclasses.NotificationReestablisher"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.TaskOrganiser.NoActionBar" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.kerumitbsl.android.taskorganiser"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>
